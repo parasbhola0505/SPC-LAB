@@ -1,0 +1,54 @@
+==============================================================================
+PRACTICAL 30
+==============================================================================
+
+AIM
+---
+Write a menu driven program to demonstrate string handling, using built-in functions such as strlen, strcat, strcpy and strcmp along with a user-defined function to reverse a string, repeated until the user chooses to exit.
+
+DESCRIPTION
+-----------
+This practical is a menu-driven program for string handling. Built-in
+functions from string.h (strlen, strcat, strcpy, strcmp) and a user-defined
+function to reverse a string are called from a menu that repeats until the
+user chooses Exit.
+
+HEADER FILES USED
+-----------------
+  - stdio.h
+  - string.h (string handling functions)
+
+DATA TYPES / STRUCTURES USED
+----------------------------
+  - char arrays a[100], b[50], c[100] (strings)
+  - int (ch menu choice, i, j)
+
+CONCEPTS AND TYPES OF CODE USED
+-------------------------------
+  - do-while loop to repeat the menu until the choice is 6
+  - switch-case statement to run the selected menu option, with default for an
+    invalid choice
+  - Built-in string functions: strlen() (length), strcat() (concatenate),
+    strcpy() (copy), strcmp() (compare, returns 0 if equal)
+  - User-defined function void reverse(char s[]) that swaps characters from
+    both ends using two index variables
+  - Passing an array to a function (arrays are passed by address, so the
+    original string changes)
+  - Checking the return value of scanf() to stop on invalid input
+  - Format specifier %zu for the size_t returned by strlen()
+  - Input limited with %49s to avoid buffer overflow
+
+FUNCTIONS USED
+--------------
+  main(), reverse(), strlen(), strcat(), strcpy(), strcmp(), printf(), scanf()
+
+ALGORITHM / STEPS
+-----------------
+  1. Show the menu: 1 Length, 2 Concat, 3 Copy, 4 Compare, 5 Reverse, 6 Exit
+  2. Read the choice and the required string(s)
+  3. Use switch to call the matching function and print the result
+  4. Repeat the menu until the user selects 6
+
+SOURCE FILE
+-----------
+  Practical_30.c
